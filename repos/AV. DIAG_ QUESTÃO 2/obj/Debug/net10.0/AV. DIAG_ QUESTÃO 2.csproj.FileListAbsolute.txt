@@ -1,0 +1,14 @@
+C:\Users\debor\source\repos\AV. DIAG_ QUESTÃO 2\obj\Debug\net10.0\AV. DIAG_ QUESTÃO 2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\debor\source\repos\AV. DIAG_ QUESTÃO 2\obj\Debug\net10.0\AV. DIAG_ QUESTÃO 2.AssemblyInfoInputs.cache
+C:\Users\debor\source\repos\AV. DIAG_ QUESTÃO 2\obj\Debug\net10.0\AV. DIAG_ QUESTÃO 2.AssemblyInfo.cs
+C:\Users\debor\source\repos\AV. DIAG_ QUESTÃO 2\obj\Debug\net10.0\AV. DIAG_ QUESTÃO 2.csproj.CoreCompileInputs.cache
+C:\Users\debor\source\repos\AV. DIAG_ QUESTÃO 2\bin\Debug\net10.0\AV. DIAG_ QUESTÃO 2.exe
+C:\Users\debor\source\repos\AV. DIAG_ QUESTÃO 2\bin\Debug\net10.0\AV. DIAG_ QUESTÃO 2.deps.json
+C:\Users\debor\source\repos\AV. DIAG_ QUESTÃO 2\bin\Debug\net10.0\AV. DIAG_ QUESTÃO 2.runtimeconfig.json
+C:\Users\debor\source\repos\AV. DIAG_ QUESTÃO 2\bin\Debug\net10.0\AV. DIAG_ QUESTÃO 2.dll
+C:\Users\debor\source\repos\AV. DIAG_ QUESTÃO 2\bin\Debug\net10.0\AV. DIAG_ QUESTÃO 2.pdb
+C:\Users\debor\source\repos\AV. DIAG_ QUESTÃO 2\obj\Debug\net10.0\AV. DIAG_ QUESTÃO 2.dll
+C:\Users\debor\source\repos\AV. DIAG_ QUESTÃO 2\obj\Debug\net10.0\refint\AV. DIAG_ QUESTÃO 2.dll
+C:\Users\debor\source\repos\AV. DIAG_ QUESTÃO 2\obj\Debug\net10.0\AV. DIAG_ QUESTÃO 2.pdb
+C:\Users\debor\source\repos\AV. DIAG_ QUESTÃO 2\obj\Debug\net10.0\AV. DIAG_ QUESTÃO 2.genruntimeconfig.cache
+C:\Users\debor\source\repos\AV. DIAG_ QUESTÃO 2\obj\Debug\net10.0\ref\AV. DIAG_ QUESTÃO 2.dll
